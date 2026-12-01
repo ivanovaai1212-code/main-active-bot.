@@ -1,0 +1,6 @@
+python-telegram-bot
+langchain
+langchain-community
+langchain-gigachat
+faiss-cpu
+flask
